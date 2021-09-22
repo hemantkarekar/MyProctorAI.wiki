@@ -7,8 +7,8 @@
 
 **[Purpose, Scope & Applicability](https://github.com/hemantkarekar/ACE/wiki/Purpose,-Scope-&-Applicability)**
 
-⚪ [Purpose](https://github.com/hemantkarekar/ACE/wiki/Purpose,-Scope-&-Applicability#purpose)
+🔹 [Purpose](https://github.com/hemantkarekar/ACE/wiki/Purpose,-Scope-&-Applicability#purpose)
 
-⚪ [Scope](https://github.com/hemantkarekar/ACE/wiki/Purpose,-Scope-&-Applicability#scope)
+🔹 [Scope](https://github.com/hemantkarekar/ACE/wiki/Purpose,-Scope-&-Applicability#scope)
 
-⚪ [Applicability](https://github.com/hemantkarekar/ACE/wiki/Purpose,-Scope-&-Applicability#applicability)
+🔹 [Applicability](https://github.com/hemantkarekar/ACE/wiki/Purpose,-Scope-&-Applicability#applicability)
