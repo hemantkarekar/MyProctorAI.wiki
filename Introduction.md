@@ -1,2 +1,2 @@
-# Introduction
+This 2020, a new type of educational facility has emerged. The COVID-19 Padamic has forced the world to work remotely. There was no exception for the education too. The education sector was broadly affected due to social distancing, frequent curfew, and lockdown situations. The school and college sectors were broadly affected as the students as well as teachers were not acquainted with the online education scheme.
 ## Background
